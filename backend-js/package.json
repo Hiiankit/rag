@@ -1,0 +1,28 @@
+{
+  "name": "voosh-backend-js",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.js",
+    "start": "node dist/server.js",
+    "build": "mkdir -p dist && cp -r src/* dist/"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.20.0",
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "redis": "^4.6.13",
+    "rss-parser": "^3.13.0"
+  }
+}
+
+
